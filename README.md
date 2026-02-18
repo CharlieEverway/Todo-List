@@ -1,8 +1,7 @@
 # Memo Pad App
 
-シンプルなメモ管理アプリです。JavaScriptの学習用として作成しました。リストごとにメモを管理でき、データはブラウザのローカルストレージに保存されます。
-
----
+シンプルなメモアプリです。JavaScriptの勉強として作成しました。
+リストごとにメモを整理でき、データはブラウザのローカルストレージに保存されます。
 
 ## 機能
 
@@ -13,7 +12,7 @@
 - ページを更新してもデータが残る（localStorage）
 - スマートフォン対応
 
----
+Live Link: https://charles-hatch.github.io/memo-app/
 
 ## 使用技術
 
@@ -22,7 +21,9 @@
 - localStorage
 - date-fns（日時表示用）
 
----
+![My Memo Pad screenshot](assets/screenshot.png)
+
+![My Memo Pad modal screenshot](assets/screenshot2.png)
 
 ## ディレクトリ構成
 
@@ -37,26 +38,6 @@ src/
 └── styles.css    # スタイル
 ```
 
----
-
-## アプリの構成について
-
-- データ管理は `storage.js` にまとめています
-- 画面の表示更新は `dom.js` で行っています
-- モーダルは1つだけ作り、用途ごとに使い回しています
-
-難しい仕組みは使わず、処理の流れが分かりやすい構成を意識しました。
-
----
-
-## 工夫した点
-
-- ファイルを分けて、役割が分かるようにしました
-- JavaScriptの基本（DOM操作、イベント、モジュール）を意識しています
-- スマートフォンでも使いやすいレイアウトにしました
-
----
-
 ## 今後やってみたいこと
 
 - メモの並び替え
@@ -66,12 +47,4 @@ src/
 
 ## 作成目的
 
-JavaScriptの基礎を練習するために作成した個人制作です。
-
-未経験エンジニアとして、コードを整理して書くことと、内容を説明できることを意識しています。
-
-## Screenshot
-
-![My Memo Pad screenshot](assets/screenshot.png)
-
-![My Memo Pad modal screenshot](assets/screenshot2.png)
+JavaScriptの基礎を練習するための個人制作です。
